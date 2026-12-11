@@ -283,9 +283,9 @@ class _SuccessWidget extends StatelessWidget {
               rating: item.rating,
               images: item.images,
             ),
-          ).fadeIn(delay: Duration(milliseconds: 20) ).shakeY();
+          ).fadeIn(delay: Duration(milliseconds: 20)).shakeY();
         },
-      )
+      ),
     );
   }
 }

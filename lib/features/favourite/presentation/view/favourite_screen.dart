@@ -15,7 +15,7 @@ class FavouriteScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("My Favourite")),
+      appBar: AppBar(title: Text("My Favourite"),leading: Text(""),),
       body: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 14),
         child: BlocProvider(
